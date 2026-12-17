@@ -26,7 +26,6 @@ Always commit and push, even with no new items, so the "Updated" date stays curr
   relevance filter below.
   - Signal Tribune, Long Beach: https://sigtrib.com/category/news/long-beach/feed/
   - Long Beach Post, all news: https://lbpost.com/feed/
-  - Long Beach Post, Bixby Knolls tag: https://lbpost.com/news/tag/bixby-knolls/feed/ (rarely updated)
   - Long Beach Watchdog: https://lbwatchdog.com/feed/
   - KTLA, Long Beach tag: the feed (https://ktla.com/tag/long-beach/feed/) refuses
     automated reads, so use WebSearch instead (e.g. `KTLA Long Beach Los Cerritos`,
