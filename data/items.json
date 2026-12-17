@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "board-agenda-2026-11-09",
@@ -112,6 +112,27 @@
       "url": "https://laist.com/news/transportation/long-beach-starts-work-on-a-backbone-of-its-bicycle-network",
       "source": "Long Beach Post via LAist",
       "found": "2026-12-16"
+    },
+    {
+      "id": "rancho-new-year-closure-2026",
+      "section": "event",
+      "title": "Rancho Los Cerritos closed for New Year's",
+      "date": "2026-12-31",
+      "end_date": "2027-01-01",
+      "summary": "The Rancho's calendar lists the historic site as closed on Dec. 31 and Jan. 1.",
+      "url": "https://www.rancholoscerritos.org/events/new-years-eve/",
+      "source": "Rancho Los Cerritos",
+      "found": "2026-12-17"
+    },
+    {
+      "id": "rancho-bilingual-storytime-2027-01-16",
+      "section": "event",
+      "title": "Bilingual storytime at Rancho Los Cerritos (January)",
+      "date": "2027-01-16",
+      "summary": "The free English and Spanish storytime for young children and families continues in 2027 on third Saturdays, starting Jan. 16, 10–10:45 a.m. in the garden.",
+      "url": "https://www.rancholoscerritos.org/events/bilingual-storytime-storytime-bilingue-en-persona-2027-01-16-2027-02-20-2027-03-20-2027-04-17-2027-05-15-2027-06-19-2027-07-17-2027-08-21-2027-09-18-2027-10-16/",
+      "source": "Rancho Los Cerritos",
+      "found": "2026-12-17"
     }
   ]
 }
