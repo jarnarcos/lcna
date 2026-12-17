@@ -21,6 +21,16 @@ Always commit and push, even with no new items, so the "Updated" date stays curr
 - https://www.loscerritosna.org/ and its `/pages` and `/events` pages (official LCNA site)
 - LCNA board agendas and minutes in Google Drive (see the section below)
 - Eventbrite events organized by "Los Cerritos Neighborhood Association"
+- RSS feeds: fetch each with WebFetch and scan items published since the last
+  `updated` date. Most items will be citywide; keep only those that pass the
+  relevance filter below.
+  - Signal Tribune, Long Beach: https://sigtrib.com/category/news/long-beach/feed/
+  - Long Beach Post, all news: https://lbpost.com/feed/
+  - Long Beach Post, Bixby Knolls tag: https://lbpost.com/news/tag/bixby-knolls/feed/ (rarely updated)
+  - Long Beach Watchdog: https://lbwatchdog.com/feed/
+  - KTLA, Long Beach tag: the feed (https://ktla.com/tag/long-beach/feed/) refuses
+    automated reads, so use WebSearch instead (e.g. `KTLA Long Beach Los Cerritos`,
+    `KTLA Bixby Knolls`) and only use results that WebFetch can open.
 - Signal Tribune (sigtrib.com), which covers Bixby Knolls, Cal Heights, Los Cerritos
 - Long Beach Post (lbpost.com), Longbeachize, Press-Telegram
 - City of Long Beach (longbeach.gov): Council District 8 and Public Works news,
