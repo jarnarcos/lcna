@@ -63,16 +63,6 @@
       "found": "2026-12-16"
     },
     {
-      "id": "zone-in-bixby-nod",
-      "section": "nearby",
-      "title": "Bixby rezoning (Zone-In Bixby) clears environmental filing",
-      "date": "2026-06-12",
-      "summary": "A Notice of Determination was posted for the zoning amendments covering the Greater Bixby Knolls planning area.",
-      "url": "https://ceqanet.lci.ca.gov/2015051054/19",
-      "source": "CEQAnet",
-      "found": "2026-12-16"
-    },
-    {
       "id": "sake-day-rancho-2026",
       "section": "nearby",
       "title": "Sake Day returned to Rancho Los Cerritos",
@@ -80,6 +70,47 @@
       "summary": "The sake festival held its fourth edition on the grounds of the historic Rancho Los Cerritos.",
       "url": "https://longbeachize.com/tags/bixby-knolls",
       "source": "Longbeachize",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "rancho-bilingual-storytime-2026-12-19",
+      "section": "event",
+      "title": "Bilingual storytime at Rancho Los Cerritos",
+      "date": "2026-12-19",
+      "summary": "English and Spanish storytime held outdoors under the trees, 10–10:45 a.m.",
+      "url": "https://www.rancholoscerritos.org/events/bilingual-storytime-storytime-bilingue-en-persona-2026-12-19/",
+      "source": "Rancho Los Cerritos",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "rancho-holiday-closure-2026",
+      "section": "event",
+      "title": "Rancho Los Cerritos closed for Christmas",
+      "date": "2026-12-24",
+      "end_date": "2026-12-25",
+      "summary": "The historic site will be closed to visitors on Dec. 24 and 25.",
+      "url": "https://www.rancholoscerritos.org/events/christmas-eve/",
+      "source": "Rancho Los Cerritos",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "rancho-world-of-holidays-2026",
+      "section": "nearby",
+      "title": "Rancho Los Cerritos holiday open house: World of Holidays",
+      "date": "2026-12-11",
+      "summary": "The free evening open house was scheduled for Dec. 11, 4–8 p.m., with candlelit adobe tours, music, crafts and displays on holiday traditions found in Long Beach.",
+      "url": "https://www.rancholoscerritos.org/events/world-of-holidays",
+      "source": "Rancho Los Cerritos",
+      "found": "2026-12-16"
+    },
+    {
+      "id": "orange-avenue-bike-lanes-2026",
+      "section": "nearby",
+      "title": "Final phase of Orange Avenue bike lanes starting, including Cal Heights stretch",
+      "date": "2026-12-02",
+      "summary": "Work is due to begin in December and finish around fall 2028. Protected lanes are planned from 52nd Street to Wardlow Road, except between Wardlow and Bixby roads, where lanes will be unprotected to address California Heights parking concerns.",
+      "url": "https://laist.com/news/transportation/long-beach-starts-work-on-a-backbone-of-its-bicycle-network",
+      "source": "Long Beach Post via LAist",
       "found": "2026-12-16"
     }
   ]
