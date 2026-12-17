@@ -19,12 +19,37 @@ Always commit and push, even with no new items, so the "Updated" date stays curr
 ## Sources, in priority order
 
 - https://www.loscerritosna.org/ and its `/pages` and `/events` pages (official LCNA site)
+- LCNA board agendas and minutes in Google Drive (see the section below)
 - Eventbrite events organized by "Los Cerritos Neighborhood Association"
 - Signal Tribune (sigtrib.com), which covers Bixby Knolls, Cal Heights, Los Cerritos
 - Long Beach Post (lbpost.com), Longbeachize, Press-Telegram
 - City of Long Beach (longbeach.gov): Council District 8 and Public Works news,
   Los Cerritos Park, Bixby Knolls projects, traffic/roundabout/crosswalk projects
 - Rancho Los Cerritos (rancholoscerritos.org) events
+
+## LCNA board documents (Google Drive connector)
+
+The public folder "LCNA Board Documents (public)" (id `1Es3DFqQWYuoJ1RnMkHVKOwZnyl_Qxv-e`)
+has one subfolder per year named `LCNA Board Documents - YYYY`. The current year's
+folder id is stored in `data/seen_docs.json` (`folder_2026`); in a new year, find
+the new subfolder with `search_files` query `parentId = '<root id>'` and add it.
+
+Each run:
+1. `search_files` with `parentId = '<current year folder id>'` (and the previous
+   year's folder during January).
+2. For each file id NOT in `seen_docs.json` → `seen`: read it with `read_file_content`,
+   then add its id to `seen`.
+3. Agendas and minutes → one `lcna` item each (date = meeting date, url = the file's
+   view URL, source "LCNA board documents"). Summarize the main topics and decisions
+   in 1–3 sentences. A confirmed future meeting date → an `event` item.
+4. Treasurer's reports: do not create items and do not publish figures.
+
+Privacy: do not name private residents, addresses, phone numbers or emails found in
+the documents. Refer to the board, committees and projects, not to individuals.
+Neutrality matters doubly here: summarize decisions, never characterize board
+members or candidates.
+
+If the Google Drive tools are unavailable, skip this section and say so in the run summary.
 
 ## Relevance filter: important
 
