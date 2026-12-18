@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "board-agenda-2026-11-09",
@@ -133,6 +133,36 @@
       "url": "https://www.rancholoscerritos.org/events/bilingual-storytime-storytime-bilingue-en-persona-2027-01-16-2027-02-20-2027-03-20-2027-04-17-2027-05-15-2027-06-19-2027-07-17-2027-08-21-2027-09-18-2027-10-16/",
       "source": "Rancho Los Cerritos",
       "found": "2026-12-17"
+    },
+    {
+      "id": "speed-cameras-long-beach-blvd-2026",
+      "section": "nearby",
+      "title": "Speed cameras now issuing citations on Long Beach Boulevard near San Antonio Drive",
+      "date": "2026-12-07",
+      "summary": "Cameras covering both directions of Long Beach Boulevard between San Antonio Drive and 45th Street moved from warnings to citations on Dec. 7, according to the city's schedule. Cameras on Cherry Avenue between Wardlow and Bixby roads followed on Dec. 12 (northbound) and Dec. 15 (southbound).",
+      "url": "https://longbeach.gov/pw/projects/automated-speed-enforcement-system/",
+      "source": "City of Long Beach",
+      "found": "2026-12-18"
+    },
+    {
+      "id": "la-river-warehouse-fire-bacteria-2026",
+      "section": "nearby",
+      "title": "Study: summer warehouse fire runoff spiked bacteria in the LA River",
+      "date": "2026-12-16",
+      "summary": "Caltech researchers found bacteria in the river reached up to 70 times normal levels after a summer fire at a Boyle Heights cold-storage warehouse. Low oxygen killed fish downstream, including in the Dominguez Gap Wetlands and the river's estuary.",
+      "url": "https://lbpost.com/news/runoff-from-the-lineage-warehouse-fire-spiked-bacteria-levels-in-the-la-river",
+      "source": "LAist via Long Beach Post",
+      "found": "2026-12-18"
+    },
+    {
+      "id": "bamboo-teri-house-41-years",
+      "section": "nearby",
+      "title": "Bamboo Teri House marks 41 years on Atlantic Avenue",
+      "date": "2026-12-14",
+      "summary": "The Signal Tribune profiles the family-run Japanese restaurant at 3391 Atlantic Ave. in the Bixby Knolls area. The owners say they are considering selling it to someone who would run it with similar care.",
+      "url": "https://sigtrib.com/with-love-and-gaman-bamboo-teri-house-continues-to-thrive-41-years-in/",
+      "source": "Signal Tribune",
+      "found": "2026-12-18"
     }
   ]
 }
