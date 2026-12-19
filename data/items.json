@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "id": "board-agenda-2026-11-09",
@@ -163,6 +163,26 @@
       "url": "https://sigtrib.com/with-love-and-gaman-bamboo-teri-house-continues-to-thrive-41-years-in/",
       "source": "Signal Tribune",
       "found": "2026-12-18"
+    },
+    {
+      "id": "parol-lantern-festival-2026",
+      "section": "event",
+      "title": "Long Beach Parol Lantern Festival at Expo Arts Center",
+      "date": "2026-12-19",
+      "summary": "Free Filipino holiday festival at 4321 Atlantic Ave., 2–7 p.m., with lantern-making workshops, dance, arts and crafts, and small businesses. This is the ninth annual edition, organized by KUBO LB.",
+      "url": "https://sigtrib.com/things-to-do-in-long-beach-the-nutcracker-sugar-booze-with-ana-gasteyer-dinner-cruise-with-santa-and-more/",
+      "source": "Signal Tribune",
+      "found": "2026-12-19"
+    },
+    {
+      "id": "first-fridays-2027-02-05",
+      "section": "event",
+      "title": "First Fridays in Bixby Knolls returns in February",
+      "date": "2027-02-05",
+      "summary": "There is no January edition because the first Friday falls on New Year's Day. The monthly evening along Atlantic Avenue resumes Feb. 5 with a Black History Month celebration.",
+      "url": "https://bixbyknollsinfo.com/first-fridays",
+      "source": "Bixby Knolls Business Improvement Association",
+      "found": "2026-12-19"
     }
   ]
 }
