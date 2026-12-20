@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "id": "board-agenda-2026-11-09",
@@ -183,6 +183,16 @@
       "url": "https://bixbyknollsinfo.com/first-fridays",
       "source": "Bixby Knolls Business Improvement Association",
       "found": "2026-12-19"
+    },
+    {
+      "id": "rancho-bird-walk-2027-01-14",
+      "section": "event",
+      "title": "Monthly bird walk at Rancho Los Cerritos",
+      "date": "2027-01-14",
+      "summary": "The Rancho's free guided bird walks take place on the second Thursday of each month, which is Jan. 14 in the new year. The 90-minute walk meets at 8 a.m. in the parking lot; check the Rancho's page to confirm the date.",
+      "url": "https://www.rancholoscerritos.org/events/categories/bird-walk",
+      "source": "Rancho Los Cerritos",
+      "found": "2026-12-20"
     }
   ]
 }
