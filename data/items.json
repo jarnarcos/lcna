@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "id": "board-agenda-2026-11-09",
@@ -193,6 +193,16 @@
       "url": "https://www.rancholoscerritos.org/events/categories/bird-walk",
       "source": "Rancho Los Cerritos",
       "found": "2026-12-20"
+    },
+    {
+      "id": "rancho-tuesday-storytime-2026-12-29",
+      "section": "event",
+      "title": "Tuesday Storytime at Rancho Los Cerritos",
+      "date": "2026-12-29",
+      "summary": "Rancho Los Cerritos holds a free weekly storytime on Tuesdays at 10 a.m. in its Visitor Center, aimed at children five and under; no registration is needed.",
+      "url": "https://www.rancholoscerritos.org/learn/storytime-programs/",
+      "source": "Rancho Los Cerritos",
+      "found": "2026-12-27"
     }
   ]
 }
