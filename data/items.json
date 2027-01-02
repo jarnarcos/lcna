@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "board-agenda-2026-11-09",
@@ -203,6 +203,36 @@
       "url": "https://www.rancholoscerritos.org/learn/storytime-programs/",
       "source": "Rancho Los Cerritos",
       "found": "2026-12-27"
+    },
+    {
+      "id": "rancho-measure-b-funding-2026",
+      "section": "nearby",
+      "title": "Rancho Los Cerritos receives Measure B arts funding",
+      "date": "2026-12-29",
+      "summary": "Rancho Los Cerritos announced it is now among the local cultural organizations funded through the city's Measure B hotel-tax revenue. The museum says the support will go toward its historic site, gardens, exhibitions and education programs; no amount was given.",
+      "url": "https://www.rancholoscerritos.org/city-of-long-beach-measure-b-funding-marks-a-milestone-for-rlc",
+      "source": "Rancho Los Cerritos",
+      "found": "2027-01-02"
+    },
+    {
+      "id": "rancho-docent-training-2027-01-23",
+      "section": "event",
+      "title": "House docent training begins at Rancho Los Cerritos",
+      "date": "2027-01-23",
+      "summary": "Volunteer training for people who want to guide visitors through the historic adobe, starting Saturday morning (9:30 am to noon) and described as a series of Saturday sessions. RSVP through the Rancho's event page.",
+      "url": "https://www.rancholoscerritos.org/events/house-docent-training/",
+      "source": "Rancho Los Cerritos",
+      "found": "2027-01-02"
+    },
+    {
+      "id": "rancho-express-creativity-2027-01-02",
+      "section": "event",
+      "title": "Open sketch and paint morning at Rancho Los Cerritos",
+      "date": "2027-01-02",
+      "summary": "A free monthly gathering, 10 am to noon on first Saturdays, for artists of any level to draw or paint on the Rancho grounds; bring your own materials and chair. Organized by the Arts Council for Long Beach.",
+      "url": "https://artslb.org/event/express-your-creativity-at-rancho-los-cerritos/2027-01-02/",
+      "source": "Arts Council for Long Beach",
+      "found": "2027-01-02"
     }
   ]
 }
